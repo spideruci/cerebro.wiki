@@ -5,10 +5,10 @@ Welcome to the wiki of the Cerebro visualization project! This wiki is meant to 
 ## Wiki Pages
 
 - [Change Logs](https://github.com/spideruci/cerebro/wiki/ChangeLog)  
-- [Project Blinky](https://github.com/spideruci/blinky)
 
 ## Other Links and Resources
 
 - [Original Research Paper](http://spideruci.org/papers/palepu13sep.pdf)
 - [Live Demo](http://www.ics.uci.edu/~vpalepu/thebrain/)
+- [Project Blinky](https://github.com/spideruci/blinky)
 
